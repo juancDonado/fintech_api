@@ -1,10 +1,15 @@
 module Api
   module V1
-    module Payments
-      class PaymentsController < ApplicationController
-        def create
-          render json: { message: "Hello World" }
-        end
+    class PaymentsController < ApplicationController
+      def create
+        response = Payments::ProcessPayment.call(payment_params)
+        render json: response
+      end
+
+      private
+
+      def payment_params
+        params.require(:payment).permit(:amount, :currency, :payment_type, details: {})
       end
     end
   end

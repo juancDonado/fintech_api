@@ -15,5 +15,9 @@ module Providers
     def normalize_response(data)
       raise NotImplementedError
     end
+
+    def get_payment_status(transaction_state)
+      raise NotImplementedError
+    end
   end
 end

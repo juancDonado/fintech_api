@@ -1,0 +1,27 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  amount: 9.99
+  amount_charges: 9.99
+  currency: MyString
+  payment_type: MyString
+  payment_status: MyString
+  provider: MyString
+  provider_reference_string: MyString
+  details: 
+  gateway_response: 
+  status: MyString
+  boolean: MyString
+
+two:
+  amount: 9.99
+  amount_charges: 9.99
+  currency: MyString
+  payment_type: MyString
+  payment_status: MyString
+  provider: MyString
+  provider_reference_string: MyString
+  details: 
+  gateway_response: 
+  status: MyString
+  boolean: MyString
